@@ -1,25 +1,25 @@
-filename = 'kubejs_enderio-neoforge-1.21.1-0.13.0.jar'
+filename = 'kubejs_enderio-neoforge-1.21.1-0.14.0.jar'
 name = 'KubeJS EnderIO'
 side = 'server'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.21.1-0.13.0+neoforge'
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-0.14.0+neoforge'
 
 [download]
-hash = '440d562bf639b347bf03bcb8e93b9a50320f8fe98512685516e77f56f11fb7d5c5f5470df5d49f218abe5798e088164085f57e30ec1c3d143a46c1e74e7430ca'
+hash = '42d609bb127a4ebc8c94dfbdd2fd03c1ba4e837174866f6c7b62d50d3d09ef7080f76deabd0f768acd5e72ea96d4b1fe321d987b05efb0e6e9901bf79df2a3ca'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/BotkzaBk/versions/FksQL3Sq/kubejs_enderio-neoforge-1.21.1-0.13.0.jar'
+url = 'https://cdn.modrinth.com/data/BotkzaBk/versions/Zy32Aemq/kubejs_enderio-neoforge-1.21.1-0.14.0.jar'
 
 [update.modrinth]
 mod-id = 'BotkzaBk'
-version = 'FksQL3Sq'
-
-[[x-prismlauncher-dependencies]]
-addonId = '49ZofO4f'
-type = 'REQUIRED'
+version = 'Zy32Aemq'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'umyGl7zF'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '49ZofO4f'
 type = 'REQUIRED'

@@ -1,0 +1,46 @@
+Detected that Windows reported recent critical or error events in the Application log,
+which can indicate that a process (including the Minecraft JVM) terminated unexpectedly.
+Scope: Application log; Levels: Error & Critical; Window: last ~15 seconds.
+
+If no java.exe (or related JVM processes) are listed below, you can disregard this message.
+To inspect these events manually:
+  1) Press Win+R, type "eventvwr.msc", press Enter.
+  2) Open "Windows Logs" → "Application".
+  3) Sort by Date and look for entries with Level = Error or Critical near the crash time.
+
+-----------------------
+Time: 2026-11-23 14:49:12.530 BRT
+Source: Application Error
+Event ID: 1000
+Level: Error
+
+Message:
+  Nome do aplicativo com falha: javaw.exe, versão: 25.0.5.1, carimbo de data/hora: 0x45cb16a0
+  Nome do módulo com falha: OpenAL.dll, versão: 1.23.1.0, carimbo de data/hora: 0x647635a1
+  Código de exceção: 0xc0000409
+  Deslocamento de falha: 0x00000000000a2b05
+  ID do processo com falha: 0x7FA0
+  Hora de início do aplicativo com falha: 0x1DD7B72D72D4007
+  Caminho do aplicativo com falha: C:\Users\Andre\AppData\Roaming\PrismLauncher\java\azul_zulu_jre25.0.5+1\bin\javaw.exe
+  Caminho do módulo com falha: C:\Users\Andre\AppData\Local\Temp\lwjgl_Andre\3.3.3+5\x64\OpenAL.dll
+  ID do relatório: 522b631e-eb0c-4658-b6e9-603f7db6df34
+  Nome completo do pacote com falha: 
+  ID do aplicativo relativo ao pacote com falha:
+
+
+Details:
+  - AppName: javaw.exe
+  - AppVersion: 25.0.5.1
+  - AppTimeStamp: 45cb16a0
+  - ModuleName: OpenAL.dll
+  - ModuleVersion: 1.23.1.0
+  - ModuleTimeStamp: 647635a1
+  - ExceptionCode: c0000409
+  - FaultingOffset: 00000000000a2b05
+  - Process ID: 32672 [0x7fa0]
+  - ProcessCreationTime: 0x1dd7b72d72d4007
+  - AppPath: C:\Users\Andre\AppData\Roaming\PrismLauncher\java\azul_zulu_jre25.0.5+1\bin\javaw.exe
+  - ModulePath: C:\Users\Andre\AppData\Local\Temp\lwjgl_Andre\3.3.3+5\x64\OpenAL.dll
+  - IntegratorReportId: 522b631e-eb0c-4658-b6e9-603f7db6df34
+-----------------------
+

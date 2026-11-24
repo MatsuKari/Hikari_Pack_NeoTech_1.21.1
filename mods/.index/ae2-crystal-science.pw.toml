@@ -1,33 +1,18 @@
-filename = 'ae2cs-1.21.1-1.2.1.jar'
+filename = 'ae2cs-1.21.1-1.3.0+alpha.jar'
 name = 'AE2 Crystal Science'
-side = 'both'
+side = ''
+x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.21.1-1.2.1'
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '1.3.0+alpha'
 
 [download]
-hash = '62909ad42aa6b2f726984ec9552621e2ad01a425050a69fef6fc8d816ede33395aaecb63de2db9f8216286c011b804b9eaeaafa851e7ef39e9743f810459b72f'
+hash = '2a80fd88d1e4ea93d22c60bb7d7c959c1b816a301bf23a26277e0fada3726fec6dc75e29399cb9365d662df923dca6d461778e538305408f07be25a6d4cd5c5c'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/uJ9afomy/versions/taIhgdOA/ae2cs-1.21.1-1.2.1.jar'
+url = 'https://cdn.modrinth.com/data/uJ9afomy/versions/F8J5hjO3/ae2cs-1.21.1-1.3.0%2Balpha.jar'
 
 [update.modrinth]
 mod-id = 'uJ9afomy'
-version = 'taIhgdOA'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'oMgZ004U'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LNytGWDc'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'XxWD5pD3'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'Ce6I4WUE'
-type = 'OPTIONAL'
+version = 'F8J5hjO3'

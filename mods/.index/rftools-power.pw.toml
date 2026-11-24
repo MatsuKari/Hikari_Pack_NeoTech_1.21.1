@@ -1,29 +1,29 @@
-filename = 'rftoolspower-1.21-7.0.6.jar'
-name = 'RFTools Power'
-side = 'both'
+filename = 'rftoolspower-1.21-7.0.9.jar'
+name = 'RFToolsPower'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.21-7.0.6'
+x-prismlauncher-version-number = '1.21-7.0.9'
 
 [download]
-hash = '727be847e0a698138a6f34f17ac31c6337e6a9ff7066bbe2a6ddb628283b2f8666ecce995f56ab0bfed6d24d56bd1b9fc2043ea456efe7d6368ea5d0a8e1ca0b'
+hash = '50a0ea0aea9da3f28bcf875011d9cf5e9fd5e75f73f0f671e2abe327afce3cfad1ea0c351c704d4d85704f4d8f272026383e9b306636bf71d873087970386cfe'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/YWbLuPa1/versions/Ujyiiyqz/rftoolspower-1.21-7.0.6.jar'
+url = 'https://cdn.modrinth.com/data/YWbLuPa1/versions/W48OOADW/rftoolspower-1.21-7.0.9.jar'
 
 [update.modrinth]
 mod-id = 'YWbLuPa1'
-version = 'Ujyiiyqz'
+version = 'W48OOADW'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'hIO8IsD8'
-type = 'REQUIRED'
+addonId = 'Eyw0UxEx'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '1Zu0uTEE'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'Eyw0UxEx'
-type = 'OPTIONAL'
+addonId = 'hIO8IsD8'
+type = 'REQUIRED'

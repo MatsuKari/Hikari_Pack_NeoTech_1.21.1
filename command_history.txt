@@ -1,14 +1,3 @@
-/reload
-/gamerule keepInventory
-/kill
-/reload
-/time set day
-/kick Nejeisu
-/time set day
-/tp Nejeisu MatsuKari
-/time set day
-/tp Nejeisu
-/gamemode survival Nejeisu
 /tp Nejeisu
 /tp Nejeisu MatsuKari
 /time set day
@@ -48,3 +37,14 @@
 /tp @s -752 ~ 4528
 /gamerule doWeatherCycle
 /gamerule doWeatherCycle true
+/locate structure minecraft:trial_chambers
+/tp @s 304 ~ -464
+/locate structure minecraft:pillager_outpost
+/tp @s 1392 ~ -656
+/tp -29059 87 43904
+/tp -27059 87 53904
+/summon minecraft:chicken
+/locate structure minecraft:village_plains
+/tp @s -896 ~ 5632
+/locate structure minecraft:village_savanna
+/tp @s 1472 ~ -864

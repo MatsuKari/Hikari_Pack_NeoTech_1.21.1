@@ -1,6 +1,6 @@
 filename = 'jei-1.21.1-neoforge-19.70.0.469.jar'
-name = 'Just Enough Items'
-side = ''
+name = 'Just Enough Items (JEI)'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
@@ -17,9 +17,9 @@ mod-id = 'u6dRKJwZ'
 version = '1vC6z8wV'
 
 [[x-prismlauncher-dependencies]]
-addonId = '7tEfOcA7'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
 addonId = 'BOHUKqOz'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7tEfOcA7'
+type = 'REQUIRED'
