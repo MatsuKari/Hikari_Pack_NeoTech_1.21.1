@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"appliedsoul:soul_storage_cell_256k"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"gateways:gate_pearl","components":"{\"gateways:gateway\":\"apotheosis:tiered/pinnacle\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"gateways:gate_pearl","components":"{\"gateways:gateway\":\"gateways:hellish_fortress\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"industrialforegoing:range_addon_tier_11","components":"{\"titanium:augments\":{Range:11.0f}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -98,6 +99,5 @@
   {"ingredient":{"id":"occultism:book_of_binding_bound_afrit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"occultism:book_of_binding_afrit"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"occultism:book_of_binding_foliot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"occultism:book_of_binding_bound_foliot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"occultism:research_fragment_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"occultism:book_of_binding_bound_foliot"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
