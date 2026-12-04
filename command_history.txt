@@ -1,5 +1,3 @@
-/tp Nejeisu
-/tp Nejeisu MatsuKari
 /time set day
 /reload
 /time set day
@@ -48,3 +46,5 @@
 /tp @s -896 ~ 5632
 /locate structure minecraft:village_savanna
 /tp @s 1472 ~ -864
+/curios add necklace MatsuKari 1
+/summon minecraft:chicken
