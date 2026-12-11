@@ -1,27 +1,24 @@
-filename = 'sophisticatedstorage-1.21.1-1.6.20.2239.jar'
+filename = 'sophisticatedstorage-1.21.1-1.6.27.2261.jar'
 name = 'Sophisticated Storage'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.21.1-1.6.20.2239'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-1.6.27.2261'
 
 [download]
-hash = 'df3a1d6f5483d8de792f127c0106c7d935497d468cf7330c65b1a1d3796069ade21367f49e4a283c2d2aa3e1244e454d36c896ba825accf3efed029c5f8e9fd5'
+hash = '13a678439a7069c28af29efbd306015a2fcebf9d51a5d0553bb7f8d2efba6984a05a7334b67544570341da2d0dbc2a03394a83e49c3956d76fcfa7bfb8be91a6'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/hMlaZH8f/versions/t9QwDIi8/sophisticatedstorage-1.21.1-1.6.20.2239.jar'
+url = 'https://cdn.modrinth.com/data/hMlaZH8f/versions/FX2sZ99G/sophisticatedstorage-1.21.1-1.6.27.2261.jar'
 
 [update.modrinth]
 mod-id = 'hMlaZH8f'
-version = 't9QwDIi8'
+version = 'FX2sZ99G'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'WRaRZdTd'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'qnQsVE2z'
+addonId = 'DMu0oBKf'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -33,6 +30,14 @@ addonId = 'b1fMg6sH'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
+addonId = 'WRaRZdTd'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nmoqTijg'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'u6dRKJwZ'
 type = 'OPTIONAL'
 
@@ -41,9 +46,5 @@ addonId = 'BAscRYKm'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'nmoqTijg'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'DMu0oBKf'
+addonId = 'qnQsVE2z'
 type = 'OPTIONAL'

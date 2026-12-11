@@ -1,20 +1,21 @@
-filename = 'ldlib2-neoforge-1.21.1-2.2.46.a-all.jar'
+filename = 'ldlib2-neoforge-1.21.1-2.2.49-all.jar'
 name = 'LowDragLib2'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'mc1.21.1-2.2.46.a-neoforge'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mc1.21.1-2.2.49-neoforge'
 
 [download]
-hash = 'bbd71923a985b9b31aa97db34dbc62e2d1819232bc58bb23d92c338b9072bd44ac1ee72d6b7c72f945b5a7eb9af2f67295b86b0eceffbc976a7ba980dcc4fdb3'
+hash = '9ff9e845296b20c96626902a8d429b6c00381fb4e4ac8d83f8a4e341578bfd3a5a10cf640acc972f9389106e8a7f085b160b7a0d2181e01c69bfb1d56eee1b98'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/B1CBVXHX/versions/Zrj8M2XK/ldlib2-neoforge-1.21.1-2.2.46.a-all.jar'
+url = 'https://cdn.modrinth.com/data/B1CBVXHX/versions/P6iLlWAD/ldlib2-neoforge-1.21.1-2.2.49-all.jar'
 
 [update.modrinth]
 mod-id = 'B1CBVXHX'
-version = 'Zrj8M2XK'
+version = 'P6iLlWAD'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'u6dRKJwZ'

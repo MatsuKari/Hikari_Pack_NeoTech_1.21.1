@@ -1,7 +1,8 @@
-filename = 'IrisSearch-1.8.4-neoforge.jar'
+filename = 'IrisSearch-1.9.0-neoforge.jar'
 name = 'IrisSearch'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [
     '1.21',
     '1.21.1 rc1',
@@ -248,20 +249,51 @@ x-prismlauncher-mc-versions = [
     '26.3-snapshot-9',
     '26.3-snapshot-10',
     '26.3',
+    '26.4 Pre-Release  1',
+    '26.4 Pre-Release  2',
+    '26.4 Pre-Release  3',
+    '26.4 rc 1',
+    '26.4 rc 2',
+    '26.4 snapshot 1',
+    '26.4 snapshot 2',
+    '26.4 snapshot 3',
+    '26.4 snapshot 4',
+    '26.4 snapshot 5',
+    '26.4 snapshot 6',
+    '26.4 snapshot 7',
+    '26.4 snapshot 8',
+    '26.4 snapshot 9',
+    '26.4 snapshot 10',
+    '26.4-pre-1',
+    '26.4-pre-2',
+    '26.4-pre-3',
+    '26.4-rc-1',
+    '26.4-rc-2',
+    '26.4-snapshot-1',
+    '26.4-snapshot-2',
+    '26.4-snapshot-3',
+    '26.4-snapshot-4',
+    '26.4-snapshot-5',
+    '26.4-snapshot-6',
+    '26.4-snapshot-7',
+    '26.4-snapshot-8',
+    '26.4-snapshot-9',
+    '26.4-snapshot-10',
+    '26.4',
     '26w14a'
 ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.8.4-neoforge'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.9.0-neoforge'
 
 [download]
-hash = '787f177ede95dfa71b88abee82f03a0181023e3fb5de1e9ed31a21197b78db0e00b902e16d58a3bcca84851c8b2e34915928860e0610f13514c7a5477c8ae977'
+hash = '97b33d651fe0f11154af1df1cabc88f14309a8fb15b38b3e7eaf7c397629e308c633ecf2f47c32367716868f640d9ff853c46a81246dac8c204e3e3d2116568e'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/bkAgg84v/versions/CSSRafns/IrisSearch-1.8.4-neoforge.jar'
+url = 'https://cdn.modrinth.com/data/bkAgg84v/versions/uYPbTQFS/IrisSearch-1.9.0-neoforge.jar'
 
 [update.modrinth]
 mod-id = 'bkAgg84v'
-version = 'CSSRafns'
+version = 'uYPbTQFS'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'YL57xq9U'

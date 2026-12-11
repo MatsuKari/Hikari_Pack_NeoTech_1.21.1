@@ -1,7 +1,3 @@
-/time set day
-/reload
-/time set day
-/reload
 /kill
 /gamerule keepInventory true
 /xp add MatsuKari 30 levels
@@ -48,3 +44,7 @@
 /tp @s 1472 ~ -864
 /curios add necklace MatsuKari 1
 /summon minecraft:chicken
+/time set day
+/gamerule doDaylightCycle false
+/time set day
+/time set noon

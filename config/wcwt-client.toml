@@ -34,3 +34,7 @@ favoritedKeys = []
 emiPreviewRecipeFill = true
 #If true: show the first two toolkit rows as left and right HUD hotbars while in the world.
 showToolkitHotbars = true
+#If true: transferring a processing recipe fills Provider Search immediately. If false: it fills when you click Encode Pattern.
+autoFillPatternProviderSearchOnRecipeTransfer = false
+#Onboarding guide topics already shown to this client (e.g. main, drive, toolkit, advanced_coding).
+completedGuideTopics = ["practice_intro", "toolkit", "toolbox"]

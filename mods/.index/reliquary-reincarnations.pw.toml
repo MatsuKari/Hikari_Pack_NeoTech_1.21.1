@@ -1,29 +1,30 @@
-filename = 'reliquary-1.21.1-2.0.86.1601.jar'
+filename = 'reliquary-1.21.1-2.0.87.1606.jar'
 name = 'Reliquary Reincarnations'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.21.1-2.0.86.1601'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-2.0.87.1606'
 
 [download]
-hash = 'cbe31ec3e468066f548659a13fb798a20c131fae2c05e2da7bb2d689a5bd5a0860fc192beac4a3d9c7a49cbc0d8faea634619e937c570347134d61ae919cfb71'
+hash = '284e55322f25add7ae594029b7a6cfb42208041972d44c8efeece3a663604aec392f48bced295df33b503631d74eb773eaf7e6939e4039d259f80f3c0f73e8ba'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/fQO83PId/versions/bek1JbQD/reliquary-1.21.1-2.0.86.1601.jar'
+url = 'https://cdn.modrinth.com/data/fQO83PId/versions/QVuRkPfR/reliquary-1.21.1-2.0.87.1606.jar'
 
 [update.modrinth]
 mod-id = 'fQO83PId'
-version = 'bek1JbQD'
+version = 'QVuRkPfR'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'nvQzSEkH'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'u6dRKJwZ'
+addonId = 'vvuO3ImH'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'vvuO3ImH'
+addonId = 'u6dRKJwZ'
 type = 'OPTIONAL'

@@ -1,19 +1,20 @@
-filename = 'appliedthaumaturge-1.21.1-1.1.0-BETA.jar'
+filename = 'appliedthaumaturge-1.21.1-1.1.1-BETA.jar'
 name = 'Applied Thaumaturge'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'appliedthaumaturge-1.21.1-1.1.0-BETA.jar'
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'appliedthaumaturge-1.21.1-1.1.1-BETA.jar'
 
 [download]
-hash = '0a4d703446eecd50aad66cf1fc77d4636bbf10a5'
+hash = '774543b71e260dd70f7d6158ed8cfafda070c02a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9498175
+file-id = 9979840
 project-id = 1718689
 
 [[x-prismlauncher-dependencies]]
@@ -21,7 +22,7 @@ addonId = '459929'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '309927'
+addonId = '223794'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
@@ -29,5 +30,5 @@ addonId = '1628024'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '223794'
+addonId = '309927'
 type = 'REQUIRED'

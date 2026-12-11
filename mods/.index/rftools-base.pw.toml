@@ -1,25 +1,26 @@
-filename = 'rftoolsbase-1.21-6.0.12.jar'
+filename = 'rftoolsbase-1.21-6.0.14.jar'
 name = 'RFToolsBase'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '1.21-6.0.12'
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '1.21-6.0.14'
 
 [download]
-hash = 'fb42ca1865db15929fd2b767a97ad89920a86462191bc2bef70a7c19e9c396ae8d38272625ca595371c99b7703fe1a2385715c194e003829746be14f093bb778'
+hash = 'abc150d1cd8c7f43fd92044b785acc2f0103d635f0685c4a261dd3cce25096c847123cbc5da1c391451d1eddd5dfc923532b76aa86d735bfaa6d057093191431'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/hIO8IsD8/versions/G0tgKUjF/rftoolsbase-1.21-6.0.12.jar'
+url = 'https://cdn.modrinth.com/data/hIO8IsD8/versions/P5CTfcSd/rftoolsbase-1.21-6.0.14.jar'
 
 [update.modrinth]
 mod-id = 'hIO8IsD8'
-version = 'G0tgKUjF'
-
-[[x-prismlauncher-dependencies]]
-addonId = '1Zu0uTEE'
-type = 'REQUIRED'
+version = 'P5CTfcSd'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'Eyw0UxEx'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1Zu0uTEE'
+type = 'REQUIRED'

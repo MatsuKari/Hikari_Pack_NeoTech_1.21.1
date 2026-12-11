@@ -1,19 +1,20 @@
-filename = 'ftb-chunks-neoforge-2101.1.24.jar'
+filename = 'ftb-chunks-neoforge-2101.1.25.jar'
 name = 'FTB Chunks'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[NEOFORGE][1.21.1] FTB Chunks 2101.1.24'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NEOFORGE][1.21.1] FTB Chunks 2101.1.25'
 
 [download]
-hash = 'f0d48143cc80918cf632a4c14c3ca3e974ed0457'
+hash = '41188aab15ee24572ed045e3af9ff49732fae227'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9594476
+file-id = 10122163
 project-id = 314906
 
 [[x-prismlauncher-dependencies]]

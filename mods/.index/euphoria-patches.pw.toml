@@ -1,8 +1,9 @@
-filename = 'EuphoriaPatcher-1.11.2-r5.10-neoforge.jar'
+filename = 'EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar'
 name = 'Euphoria Patcher'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [
     '1.21',
     '1.21.1 rc1',
@@ -249,17 +250,48 @@ x-prismlauncher-mc-versions = [
     '26.3-snapshot-9',
     '26.3-snapshot-10',
     '26.3',
+    '26.4 Pre-Release  1',
+    '26.4 Pre-Release  2',
+    '26.4 Pre-Release  3',
+    '26.4 rc 1',
+    '26.4 rc 2',
+    '26.4 snapshot 1',
+    '26.4 snapshot 2',
+    '26.4 snapshot 3',
+    '26.4 snapshot 4',
+    '26.4 snapshot 5',
+    '26.4 snapshot 6',
+    '26.4 snapshot 7',
+    '26.4 snapshot 8',
+    '26.4 snapshot 9',
+    '26.4 snapshot 10',
+    '26.4-pre-1',
+    '26.4-pre-2',
+    '26.4-pre-3',
+    '26.4-rc-1',
+    '26.4-rc-2',
+    '26.4-snapshot-1',
+    '26.4-snapshot-2',
+    '26.4-snapshot-3',
+    '26.4-snapshot-4',
+    '26.4-snapshot-5',
+    '26.4-snapshot-6',
+    '26.4-snapshot-7',
+    '26.4-snapshot-8',
+    '26.4-snapshot-9',
+    '26.4-snapshot-10',
+    '26.4',
     '26w14a'
 ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.11.2-r5.10-neoforge'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.11.7-r5.10.1-neoforge'
 
 [download]
-hash = '19adaa62567117fa239e19b80b04485ee7b9cbae158425dc788918e3d4e7cde4a8f4d9b181a4887b7174954de345b84d776b5b6e9803fc3b3a96699d705c90ca'
+hash = '1f37f9920fc76581b94a50bc810e3cf88239c865a5e38596d32c94519f4b7171354eb43d26853dce8e446d511654b280ad0dfd0c1762baf7b4be9bf2207db208'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/4H6sumDB/versions/fqKNZqvM/EuphoriaPatcher-1.11.2-r5.10-neoforge.jar'
+url = 'https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar'
 
 [update.modrinth]
 mod-id = '4H6sumDB'
-version = 'fqKNZqvM'
+version = 'f3XBhmT4'

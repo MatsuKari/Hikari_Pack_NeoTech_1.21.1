@@ -1,18 +1,19 @@
-filename = 'Glassential-renewed-1.21.1-3.4.7.jar'
+filename = 'Glassential-renewed-1.21.1-3.4.8.jar'
 name = 'Glassential-renewed'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.4.7'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.4.8'
 
 [download]
-hash = 'f61f3c503321c0efc8450be29a0512934375bfb2237355d79ea7a198f78742492806c76b2f4b4d19765dd00c8eaa44ecf881bf83b2c7baa9a5ebc7f10e1ff184'
+hash = 'bd58b7fda95a1ac28b4805ec3bcf7f5ef6de76d3a1f5624fdcd2de9ffec2820cddc238afa31920825c556f66b63019c6ef4fc6c60c11b74d8d81530cb3b78f18'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/kc9FSsYx/versions/knYwchce/Glassential-renewed-1.21.1-3.4.7.jar'
+url = 'https://cdn.modrinth.com/data/kc9FSsYx/versions/zDAEz0a0/Glassential-renewed-1.21.1-3.4.8.jar'
 
 [update.modrinth]
 mod-id = 'kc9FSsYx'
-version = 'knYwchce'
+version = 'zDAEz0a0'

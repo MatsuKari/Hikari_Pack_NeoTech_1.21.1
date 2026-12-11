@@ -1,25 +1,26 @@
-filename = 'itemzoomer-neoforge-2.3.0-1.21.1.jar'
+filename = 'itemzoomer-neoforge-2.4.0-1.21.1.jar'
 name = 'Item Zoomer'
-side = ''
+side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'itemzoomer-neoforge-2.3.0-1.21.1.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'itemzoomer-neoforge-2.4.0-1.21.1.jar'
 
 [download]
-hash = '57bce1fc92dccdffa62daaf2f9bf9d36a1f716d5'
+hash = '4f841daf902dbf49a80cea2e4bd006b5dd2979c8'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9193504
+file-id = 10163230
 project-id = 1233458
 
 [[x-prismlauncher-dependencies]]
-addonId = '348521'
+addonId = '419699'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '419699'
+addonId = '348521'
 type = 'REQUIRED'

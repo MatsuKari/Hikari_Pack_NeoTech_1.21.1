@@ -1,37 +1,38 @@
-filename = 'neoecoae-21.2.18.jar'
+filename = 'neoecoae-21.3.0.jar'
 name = 'Neo ECO AE Extension'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '21.2.18'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '21.3.0'
 
 [download]
-hash = 'c9a5b4c5e8667888c8494c06b00168d4595836e793fc237f207bab92d8c01419e11fb3c66b68858f8053c3306fd602610ffeb637df68d2eb5d52d8bcf337326b'
+hash = 'd73c33cce23cb6124cdc8dce95754ac3f8488305846532683e79cab4e6a9e587886f1edea3e16f77b9286a342210f5bc56ba6c864f4a1478ec01e1030dd48a77'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/udZtKfzP/versions/VvYa1k4B/neoecoae-21.2.18.jar'
+url = 'https://cdn.modrinth.com/data/udZtKfzP/versions/vBDKqp5n/neoecoae-21.3.0.jar'
 
 [update.modrinth]
 mod-id = 'udZtKfzP'
-version = 'VvYa1k4B'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'nvQzSEkH'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'ERXg8PW9'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'u6dRKJwZ'
-type = 'OPTIONAL'
+version = 'vBDKqp5n'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'B1CBVXHX'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'XxWD5pD3'
 type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'XmZgyZzj'
+type = 'OPTIONAL'

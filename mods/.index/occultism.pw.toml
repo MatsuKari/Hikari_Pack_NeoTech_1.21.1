@@ -1,27 +1,24 @@
-filename = 'occultism-1.21.1-neoforge-1.227.0.jar'
+filename = 'occultism-1.21.1-neoforge-1.228.0.jar'
 name = 'Occultism'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.21.1-neoforge-1.227.0'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-neoforge-1.228.0'
 
 [download]
-hash = '063d775420e1efa916d1ed94f3f5bfc3b00b976b1de6fc333eda9886ea3665aa38254407a18469ed0a334bcac67b204392c9bf197fc10916ce36a9e29abd5ef0'
+hash = '6ac69af2ba5d2cb4699d0127eeb10199aa7479c3c2ecc30057c0d0ff10a44f40c4a82faac6606a4423aa6d67ed1960b15d13ad04d7a83053215239b53b91fc48'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/sbJh4AZw/versions/SFDVXWYt/occultism-1.21.1-neoforge-1.227.0.jar'
+url = 'https://cdn.modrinth.com/data/sbJh4AZw/versions/fIdAPPpW/occultism-1.21.1-neoforge-1.228.0.jar'
 
 [update.modrinth]
 mod-id = 'sbJh4AZw'
-version = 'SFDVXWYt'
+version = 'fIdAPPpW'
 
 [[x-prismlauncher-dependencies]]
-addonId = '692GClaE'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '8BmcQJ2H'
+addonId = 'PuyPazRT'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
@@ -29,17 +26,21 @@ addonId = 'u6dRKJwZ'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
+addonId = '692GClaE'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'uOVMgoil'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'vvuO3ImH'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'PuyPazRT'
+addonId = '8BmcQJ2H'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'fRiHVvU7'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'REQUIRED'

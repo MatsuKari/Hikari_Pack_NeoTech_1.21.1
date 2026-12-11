@@ -1,9 +1,15 @@
 [
   {"version":1},
+  {"ingredient":{"aspect":"thaumaturge:praecantatio"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"aspect":"thaumaturge:auram"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"aspect":"thaumaturge:vitreus"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stonecutter"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":"mekanism:nuclear_waste","type":"mekanism.api.chemical.ChemicalStack","bookmarkType":"INGREDIENT"},
+  {"ingredient":"mekanism:polonium","type":"mekanism.api.chemical.ChemicalStack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"mekanism:pellet_polonium"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:carved_pumpkin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:jack_o_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumaturge:goggles_revealing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"aspect":"thaumaturge:praecantatio"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
   {"ingredient":{"aspect":"thaumaturge:instrumentum"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
   {"ingredient":{"aspect":"thaumaturge:instrumentum","amount":5},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumaturge:ingot_brass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -29,7 +35,6 @@
   {"ingredient":{"id":"thaumaturge:table_wood"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumaturge:nitor_yellow"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumaturge:salis_mundus"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"aspect":"thaumaturge:auram"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumaturge:thaumometer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:potion","components":"{\"minecraft:potion_contents\":{potion:\"minecraft:awkward\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"recipe":{"registryName":"minecraft:item.minecraft.potion.effect_id.minecraft.awkward.to.item.minecraft.potion.effect_id.apothic_attributes.haste","ingredient":{"ingredient":{"id":"minecraft:potion","components":"{\"minecraft:potion_contents\":{potion:\"apothic_attributes:haste\"}}"},"type":"item_stack"},"ingredient_role":"OUTPUT"},"recipeType":"minecraft:brewing","bookmarkType":"RECIPE"},
@@ -93,11 +98,5 @@
   {"ingredient":{"id":"sophisticatedbackpacks:pickup_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"apotheosis:salvaging_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:iron_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"mekanism:atomic_disassembler"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"minecraft:lead"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"appliedsoul:soul_storage_cell_256k"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"gateways:gate_pearl","components":"{\"gateways:gateway\":\"gateways:hellish_fortress\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"industrialforegoing:range_addon_tier_11","components":"{\"titanium:augments\":{Range:11.0f}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"industrialforegoing:mob_crusher"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"industrialforegoing:machine_frame_simple"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"mekanism:atomic_disassembler"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
