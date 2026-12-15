@@ -1,28 +1,24 @@
-filename = 'sodium-extra-neoforge-0.9.7+mc1.21.1.jar'
+filename = 'sodium-extra-neoforge-0.9.4+mc1.21.1.jar'
 name = 'Sodium Extra'
-side = ''
+side = 'client'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'mc1.21.1-0.9.7+neoforge'
+x-prismlauncher-version-number = 'mc1.21.1-0.9.4+neoforge'
 
 [download]
-hash = '45234810328b42b9feb5aa4d86c40247d9e8ab1aeaee7aa5c541e0e0a77ca0731034649b7e2b6cd96f076220fb95f5f2d64e87c2e390edfa623570e0a342f6b6'
+hash = 'b930a9c6364bdbac42da7175f9fa71360053cd046d2f1e9a99d712e5942299882bfb585e5b661490b791e219b5dd6b9f064fb94f169d7a32a9934c1dc2b85edf'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/PtjYWJkn/versions/ufpcXU9c/sodium-extra-neoforge-0.9.4%2Bmc1.21.1.jar'
 
 [update.modrinth]
 mod-id = 'PtjYWJkn'
-version = 'EFEzBx1v'
+version = 'ufpcXU9c'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'AANobbMI'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'EE4vxUHj'
+addonId = 'Bh37bMuy'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -30,5 +26,9 @@ addonId = 'YL57xq9U'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = 'Bh37bMuy'
+addonId = 'EE4vxUHj'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'REQUIRED'

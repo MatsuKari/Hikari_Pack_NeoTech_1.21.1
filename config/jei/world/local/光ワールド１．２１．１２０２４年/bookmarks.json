@@ -81,5 +81,9 @@
   {"ingredient":{"id":"apotheosis:no_ai_spawner_rune"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"apothic_enchanting:infused_breath"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"thaumaturge:ingot_brass"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"aspect":"thaumaturge:instrumentum"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"aspect":"thaumaturge:instrumentum"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"thaumaturge:focus_1"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"aspect":"thaumaturge:praecantatio"},"type":"thaumaturge:aspect","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"thaumaturge:alumentum"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"thaumaturge:ingot_thaumium"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

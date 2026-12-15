@@ -1,6 +1,6 @@
 filename = 'ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar'
-name = 'Extreme Sound Muffler'
-side = ''
+name = 'Extreme sound muffler'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false

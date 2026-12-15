@@ -1,6 +1,6 @@
 filename = 'MysticalAgriculture-1.21.1-8.0.30.jar'
 name = 'Mystical Agriculture'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
